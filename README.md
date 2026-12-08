@@ -7,7 +7,7 @@ not a live exchange and does not custody funds or provide trading services.
 ## Requirements
 
 - Node.js 22 or newer
-- pnpm 10 or newer
+- pnpm 12 or newer
 
 ## Start locally
 
